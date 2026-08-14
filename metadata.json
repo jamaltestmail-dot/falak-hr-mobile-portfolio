@@ -1,0 +1,6 @@
+{
+  "name": "Falak HR Suite",
+  "description": "Falak ERP Companion is a comprehensive, production-grade enterprise HR application for handling attendance, geofenced punching, self-services, requests, payroll, documents, and real-time team communication offline-first.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

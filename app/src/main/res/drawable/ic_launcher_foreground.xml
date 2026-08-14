@@ -1,0 +1,19 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Centered bold vector shield with corporate ERP building portals -->
+    <path
+        android:fillColor="#3B82F6"
+        android:pathData="M54,24 L78,34 L78,59 C78,74.5 67.8,88.7 54,94 C40.2,88.7 30,74.5 30,59 L30,34 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,34 L70,41 L70,59 C70,70.5 62,81.5 54,85.5 C46,81.5 38,70.5 38,59 L38,41 Z" />
+    <path
+        android:fillColor="#0A2540"
+        android:pathData="M48,48 H60 V72 H48 Z" />
+    <path
+        android:fillColor="#3B82F6"
+        android:pathData="M51,52 H57 V68 H51 Z" />
+</vector>
